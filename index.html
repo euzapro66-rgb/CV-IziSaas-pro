@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eugène Zamore - Développeur & Expert Tech</title>
+    <meta name="description" content="CV de Eugène Zamore - Découvrez mon parcours, mes compétences et mes réalisations.">
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for background effects if needed, or pure CSS -->
+    <div class="bg-gradient"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">E.Z<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact" class="btn-primary">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <div class="hero-text" data-reveal="left">
+                    <span class="badge">Disponible pour de nouvelles opportunités</span>
+                    <h1 class="title">Bonjour, je suis <span class="highlight">Eugène</span>.</h1>
+                    <h2 class="subtitle">Créateur d'expériences numériques d'exception.</h2>
+                    <p class="description">Je conçois et développe des solutions web innovantes, performantes et esthétiques pour propulser vos projets vers l'avenir.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn-primary">Me contacter <i class="ph ph-arrow-right"></i></a>
+                        <a href="#experience" class="btn-secondary">Voir mon parcours</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ph ph-x-logo"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper" data-reveal="right">
+                    <div class="glass-card image-card">
+                        <img src="assets/profile.jpg" alt="Eugène Zamore" class="profile-img">
+                        <div class="floating-badge top-right">
+                            <i class="ph-fill ph-star"></i>
+                            <span>Senior</span>
+                        </div>
+                        <div class="floating-badge bottom-left">
+                            <i class="ph-fill ph-code"></i>
+                            <span>Clean Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <h2>À propos de moi</h2>
+                    <p>Une passion pour la technologie et l'innovation.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text glass-card" data-reveal="left">
+                        <i class="ph ph-quotes about-icon"></i>
+                        <p>Fort de plusieurs années d'expérience dans l'écosystème tech, j'ai accompagné diverses entreprises dans leur transformation digitale. Mon approche combine une vision stratégique et une rigueur technique absolue.</p>
+                        <p>Je crois fermement que le design et la performance ne doivent faire qu'un. C'est pourquoi je mets un point d'honneur à créer des interfaces fluides, intuitives et visuellement marquantes.</p>
+                    </div>
+                    <div class="about-stats" data-reveal="right">
+                        <div class="stat-card glass-card">
+                            <h3>5+</h3>
+                            <p>Années d'expérience</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <h3>50+</h3>
+                            <p>Projets réalisés</p>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <h3>100%</h3>
+                            <p>Clients satisfaits</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <h2>Mon Parcours</h2>
+                    <p>Découvrez mes précédentes expériences professionnelles.</p>
+                </div>
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item" data-reveal="up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">2023 - Présent</span>
+                            <h3>Lead Développeur Full-Stack</h3>
+                            <h4>TechVision Innovators</h4>
+                            <p>Direction technique d'une équipe de 5 développeurs. Refonte complète de l'architecture logicielle vers des micro-services. Amélioration des performances globales de 40%.</p>
+                            <div class="tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="timeline-item" data-reveal="up" data-delay="100">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">2020 - 2023</span>
+                            <h3>Développeur Web Confirmé</h3>
+                            <h4>Creative Digital Agency</h4>
+                            <p>Création d'applications web sur-mesure pour des clients internationaux. Mise en place de design systems et de pipelines CI/CD.</p>
+                            <div class="tags">
+                                <span>Vue.js</span>
+                                <span>Python</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="timeline-item" data-reveal="up" data-delay="200">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">2018 - 2020</span>
+                            <h3>Développeur Front-End</h3>
+                            <h4>StartUp XYZ</h4>
+                            <p>Intégration de maquettes haute-fidélité, optimisation SEO et création d'animations complexes pour des expériences immersives.</p>
+                            <div class="tags">
+                                <span>JavaScript</span>
+                                <span>CSS/SASS</span>
+                                <span>HTML5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <h2>Compétences</h2>
+                    <p>Les technologies et outils que je maîtrise.</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category glass-card" data-reveal="up">
+                        <div class="skill-header">
+                            <i class="ph ph-browsers"></i>
+                            <h3>Front-End</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span>HTML / CSS Moderne</span> <div class="progress-bar"><div class="progress" style="width: 95%"></div></div></li>
+                            <li><span>JavaScript / TypeScript</span> <div class="progress-bar"><div class="progress" style="width: 90%"></div></div></li>
+                            <li><span>React / Vue / Next.js</span> <div class="progress-bar"><div class="progress" style="width: 85%"></div></div></li>
+                            <li><span>Animations (GSAP, Framer)</span> <div class="progress-bar"><div class="progress" style="width: 80%"></div></div></li>
+                        </ul>
+                    </div>
+                    <div class="skill-category glass-card" data-reveal="up" data-delay="100">
+                        <div class="skill-header">
+                            <i class="ph ph-database"></i>
+                            <h3>Back-End & DevOps</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span>Node.js / Python</span> <div class="progress-bar"><div class="progress" style="width: 85%"></div></div></li>
+                            <li><span>Bases de données (SQL, NoSQL)</span> <div class="progress-bar"><div class="progress" style="width: 80%"></div></div></li>
+                            <li><span>Docker / CI/CD</span> <div class="progress-bar"><div class="progress" style="width: 75%"></div></div></li>
+                            <li><span>Cloud (AWS, Vercel)</span> <div class="progress-bar"><div class="progress" style="width: 70%"></div></div></li>
+                        </ul>
+                    </div>
+                    <div class="skill-category glass-card" data-reveal="up" data-delay="200">
+                        <div class="skill-header">
+                            <i class="ph ph-palette"></i>
+                            <h3>Design & Soft Skills</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span>UI/UX Design (Figma)</span> <div class="progress-bar"><div class="progress" style="width: 80%"></div></div></li>
+                            <li><span>Clean Code / Architecture</span> <div class="progress-bar"><div class="progress" style="width: 90%"></div></div></li>
+                            <li><span>Gestion de projet Agile</span> <div class="progress-bar"><div class="progress" style="width: 85%"></div></div></li>
+                            <li><span>Communication / Leadership</span> <div class="progress-bar"><div class="progress" style="width: 90%"></div></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-wrapper glass-card" data-reveal="up">
+                    <div class="contact-info">
+                        <h2>Prêt à collaborer ?</h2>
+                        <p>N'hésitez pas à me contacter pour discuter de vos projets, de vos idées ou simplement pour échanger.</p>
+                        <ul class="contact-methods">
+                            <li><i class="ph ph-envelope-simple"></i> contact@eugenezamore.com</li>
+                            <li><i class="ph ph-map-pin"></i> Paris, France (Remote possible)</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Envoyer <i class="ph ph-paper-plane-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year"></span> Eugène Zamore. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
